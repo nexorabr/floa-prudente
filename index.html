@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Floá Café e Flor | Presidente Prudente</title>
+<meta name="description" content="Cafeteria no Bairro do Bosque, em Presidente Prudente. Cada prato chega com uma flor de verdade.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=Figtree:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--terra:#b5472c;--oliva:#4b5a2c;--lousa:#1f2420;--zinia:#d9301f;--jasmim:#f2c53d;--creme:#f6ecdc;--tinta:#241c16;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--tinta);background:var(--creme);font-size:17px;line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.02}
+a{color:inherit}
+.w{padding:0 var(--m);max-width:1160px;margin:0 auto}
+section{padding:72px 0}
+.rot{font-family:Caveat,cursive;font-size:24px;line-height:1;color:var(--jasmim)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:700;font-size:16px;text-decoration:none;background:var(--zinia);color:#fff;border-radius:4px;border:0;cursor:pointer;font-family:inherit}
+.btn.j{background:var(--jasmim);color:var(--lousa)}
+.btn.l{background:transparent;border:2px solid currentColor}
+/* topo */
+.topo{background:var(--oliva);color:var(--creme);padding:0}
+.topo .foto{position:relative;aspect-ratio:1/1;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .foto::after{content:"";position:absolute;inset:auto 0 0 0;height:90px;background:linear-gradient(transparent,var(--oliva))}
+.topo .tx{padding:8px var(--m) 56px}
+.marca{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:18px}
+.marca i{width:14px;height:14px;border-radius:50%;background:var(--zinia);box-shadow:0 0 0 4px var(--jasmim)}
+.topo h1{font-size:clamp(46px,13vw,92px);margin-bottom:18px}
+.topo h1 em{color:var(--jasmim);font-style:italic}
+.topo p{max-width:30em;margin-bottom:28px;opacity:.95}
+.acoes{display:flex;gap:12px;flex-wrap:wrap}
+.faixa{background:var(--terra);color:var(--creme);padding:26px 0;text-align:center}
+.faixa b{font-family:Fraunces,serif;font-size:40px;display:block;line-height:1}
+.faixa span{font-size:15px;letter-spacing:.04em}
+/* lousa */
+.lousa{background:var(--lousa);color:var(--creme);background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:5px 5px}
+.lousa h2{font-size:clamp(36px,9vw,64px);margin:6px 0 10px}
+.lousa .intro{opacity:.8;margin-bottom:36px;max-width:34em}
+.pratos{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.prato{display:grid;gap:14px;min-width:0}
+.prato .pic{border:3px solid var(--creme);border-radius:4px;overflow:hidden;aspect-ratio:4/3}
+.prato .pic img{width:100%;height:100%;object-fit:cover}
+.num{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#2f4a2a;border:3px solid var(--creme);font-family:Fraunces,serif;font-weight:700;font-size:20px;margin-right:12px;flex:none}
+.prato h3{font-size:28px;display:flex;align-items:center}
+.prato p{opacity:.85;font-size:16px}
+.prato .flor{color:var(--jasmim);font-family:Caveat,cursive;font-size:22px}
+/* frase */
+.frase{background:var(--jasmim);color:var(--lousa);text-align:center}
+.frase p{font-family:Fraunces,serif;font-size:clamp(28px,7.4vw,56px);line-height:1.12;max-width:20em;margin:0 auto;font-weight:700}
+.frase .rot{color:var(--terra);margin-bottom:18px;display:block}
+/* salao */
+.salao{background:var(--terra);color:var(--creme)}
+.salao .g{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}
+.salao h2{font-size:clamp(36px,9vw,60px);margin-bottom:14px}
+.salao .duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.salao .duas .pic{aspect-ratio:3/4;overflow:hidden}
+.salao .duas img{width:100%;height:100%;object-fit:cover}
+.salao .larga{aspect-ratio:10/7;overflow:hidden}
+.salao .larga .pic{height:100%}.salao .larga img{width:100%;height:100%;object-fit:cover}
+/* jardim */
+.jardim{background:var(--oliva);color:var(--creme)}
+.jardim h2{font-size:clamp(36px,9vw,60px);margin:6px 0 16px}
+.jardim .gj{display:grid;gap:12px;margin-top:30px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.jardim .gj .pic{overflow:hidden;aspect-ratio:3/4}
+.jardim .gj .pic.t{grid-column:1/-1;aspect-ratio:12/7}
+.jardim .gj img{width:100%;height:100%;object-fit:cover}
+/* pertinho */
+.perto .grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:28px}
+.perto .grade .pic{overflow:hidden;aspect-ratio:3/4}
+.perto .grade img{width:100%;height:100%;object-fit:cover}
+.perto h2,.dep h2,.pedido h2,.duv h2,.hor h2{font-size:clamp(34px,8.6vw,58px);margin-bottom:14px}
+.perto .grade .pic:nth-child(1),.perto .grade .pic:nth-child(2){aspect-ratio:1/1}
+/* depoimentos */
+.dep{background:#ecdcc1}
+.dep .cards{display:grid;gap:18px;margin-top:28px;grid-template-columns:minmax(0,1fr)}
+.card{background:var(--creme);border-left:8px solid var(--zinia);padding:24px 22px;border-radius:2px}
+.card:nth-child(2){border-color:var(--jasmim)}.card:nth-child(3){border-color:var(--oliva)}
+.card .e{color:var(--zinia);letter-spacing:.2em;font-size:18px}
+.card p{font-family:Fraunces,serif;font-size:19px;line-height:1.4;margin:10px 0 14px}
+.card small{font-weight:700}
+/* pedido */
+.pedido{background:var(--lousa);color:var(--creme)}
+.pedido form{margin-top:26px;background:var(--creme);color:var(--tinta);padding:26px 22px;border-radius:4px}
+.pedido fieldset{border:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:20px}
+.pedido legend{font-family:Fraunces,serif;font-weight:700;font-size:24px;margin-bottom:12px;padding:0}
+.pedido fieldset label{display:flex;align-items:center;padding:10px 14px;border:2px solid var(--oliva);border-radius:4px;font-weight:500;line-height:1.2}
+.pedido fieldset label:has(:checked){background:var(--oliva);color:#fff}
+.pedido fieldset label:has(:focus-visible){outline:3px solid var(--jasmim);outline-offset:2px}
+.pedido>.w>form>label{display:block;font-weight:700;margin-bottom:6px}
+.pedido input[type=text]{border:2px solid var(--oliva);border-radius:4px;padding:0 12px;font-family:inherit;background:#fff}
+.pedido [data-msg]{margin:18px 0;padding:14px;background:#efe3cc;border-radius:4px;font-size:15px}
+.pedido .btn{width:100%}
+/* duvidas */
+.duv details{border-bottom:2px solid var(--oliva);padding:6px 0}
+.duv summary{font-family:Fraunces,serif;font-weight:700;font-size:21px}
+.duv details p{padding:4px 0 16px;max-width:36em}
+/* horario */
+.hor{background:var(--oliva);color:var(--creme)}
+.hor .g{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.hor table{width:100%;border-collapse:collapse}
+.hor td{padding:11px 0;border-bottom:1px solid rgba(246,236,220,.3)}
+.hor td:last-child{text-align:right;font-weight:700}
+.hor .hoje td{color:var(--jasmim)}
+.hor address{font-style:normal;font-size:19px;margin:6px 0 22px}
+footer{background:var(--lousa);color:var(--creme);padding:34px 0 calc(34px + 84px);text-align:center;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+@media(min-width:900px){
+ :root{--m:40px}section{padding:110px 0}
+ .topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh;align-items:stretch}
+ .topo .foto{aspect-ratio:auto;order:2;height:100%}.topo .foto::after{display:none}
+ .topo .tx{display:flex;flex-direction:column;justify-content:center;padding:60px 60px 60px max(40px,calc((100vw - 1160px)/2))}
+ .pratos{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}
+ .pratos .prato:last-child:nth-child(odd){grid-column:1/-1}
+ .salao .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:60px}
+ .perto .grade{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .perto .grade .pic:nth-child(n){aspect-ratio:3/4}
+ .dep .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hor .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .jardim .gj{grid-template-columns:repeat(3,minmax(0,1fr))}.jardim .gj .pic.t{grid-column:auto;aspect-ratio:3/4}
+ .fixo{display:none}
+ footer{padding-bottom:34px}
+}
+@media(max-width:859px){.jardim .gj .pic.t,.jardim .gj .pic.t .pic{width:100%;aspect-ratio:auto}.jardim .gj .pic.t img{aspect-ratio:12/9;height:auto}}
+</style>
+</head>
+<body>
+<header class="topo">
+ <div class="foto"><img src="img/fa.jpg" alt="Sanduíche com uma zínia vermelha no prato" width="1200" height="900"></div>
+ <div class="tx">
+  <div class="marca" data-abre="0"><i></i>Floá · Café e Flor</div>
+  <h1 data-abre="1">Cada prato chega com <em>uma flor</em>.</h1>
+  <p data-abre="2">Café, almoço e jardim no Bairro do Bosque, em Presidente Prudente. A flor é de verdade, a comida também.</p>
+  <div class="acoes" data-abre="3" data-cta-topo>
+   <a class="btn" data-btn data-botao-topo href="https://wa.me/5518997035617?text=Oi%2C%20Flo%C3%A1!%20Vim%20pelo%20site." target="_blank" rel="noopener">Falar no WhatsApp</a>
+   <a class="btn j l" data-btn href="#cardapio" style="color:var(--creme)">Ver a lousa</a>
+  </div>
+ </div>
+</header>
+<div class="faixa"><b>4,8</b><span>no Google · 119 avaliações</span></div>
+
+<section class="lousa" id="cardapio"><div class="w">
+ <span class="rot">a lousa de hoje</span>
+ <h2>Cinco pedidos da casa</h2>
+ <p class="intro">Cada caneca verde tem um número. Escolha o prato e peça pelo WhatsApp; preço e o que tem hoje a gente confirma na conversa.</p>
+ <div class="pratos">
+  <article class="prato" data-entra="foto"><div class="pic"><img src="img/san.jpg" alt="Sanduíche com folhas, tomate e uma zínia vermelha" loading="lazy" width="750" height="700"></div>
+   <h3><span class="num">1</span>Sanduíche com zínia</h3><span class="flor">flor do prato: zínia vermelha</span>
+   <p>Pão crocante, recheio cremoso, folhas e tomate, servido no prato azul-acinzentado.</p>
+   <a class="btn" data-btn href="https://wa.me/5518997035617?text=Oi%2C%20Flo%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20sandu%C3%ADche.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir o sanduíche</a></article>
+  <article class="prato" data-entra="foto"><div class="pic"><img src="img/pao.jpg" alt="Pão tostado e uma flor de jasmim-manga em prato escuro" loading="lazy" width="950" height="788"></div>
+   <h3><span class="num">2</span>Pão tostado com jasmim</h3><span class="flor">flor do prato: jasmim-manga amarelo</span>
+   <p>Pãozinho tostado, com a flor amarela ao lado, com café.</p>
+   <a class="btn" data-btn href="https://wa.me/5518997035617?text=Oi%2C%20Flo%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20p%C3%A3o%20tostado.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir o pão tostado</a></article>
+  <article class="prato" data-entra="foto"><div class="pic"><img src="img/ovos.jpg" alt="Tigela com ovos mexidos, bacon, tomates assados e torrada" loading="lazy" width="1150" height="820"></div>
+   <h3><span class="num">3</span>Tigela de ovos mexidos</h3>
+   <p>Ovos mexidos cremosos, bacon, tomates assados, torrada e cebolinha.</p>
+   <a class="btn" data-btn href="https://wa.me/5518997035617?text=Oi%2C%20Flo%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%20a%20tigela%20de%20ovos%20mexidos.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir a tigela</a></article>
+  <article class="prato" data-entra="foto"><div class="pic"><img src="img/fd.jpg" alt="Copo de suco de laranja com canudo ao lado de uma caneca verde numerada" loading="lazy" width="896" height="1200" style="object-position:center 60%"></div>
+   <h3><span class="num">4</span>Suco de laranja</h3>
+   <p>Gelado, no copo alto com canudo, na mesa do jardim.</p>
+   <a class="btn" data-btn href="https://wa.me/5518997035617?text=Oi%2C%20Flo%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20suco%20de%20laranja.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir o suco</a></article>
+  <article class="prato" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Xícara de café espresso com uma flor de jasmim-manga ao lado" loading="lazy" width="560" height="650"></div>
+   <h3><span class="num">5</span>Café na xícara branca</h3>
+   <p>Espresso servido com dois docinhos no pires.</p>
+   <a class="btn" data-btn href="https://wa.me/5518997035617?text=Oi%2C%20Flo%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20caf%C3%A9.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir o café</a></article>
+ </div>
+</div></section>
+
+<section class="frase"><div class="w"><span class="rot">o jeito da casa</span>
+ <p data-palavras>Aqui a flor não enfeita a mesa. Ela vai no prato, junto com a comida, para você comer devagar e ficar um pouco mais.</p></div></section>
+
+<section class="salao"><div class="w"><div class="g">
+ <div><span class="rot" style="color:var(--jasmim)">o salão</span><h2>Parede terracota, lousa e mesa de madeira</h2>
+  <p>Dentro da casa, paredes terracota e verde-oliva, piso xadrez, mesas de madeira clara e uma lousa no fundo. Cada mesa tem a sua caneca verde numerada.</p>
+  <p style="margin-top:12px">Quem prefere ar livre vai direto para o jardim.</p></div>
+ <div class="larga" data-entra="foto"><div class="pic" style="height:100%"><img src="img/mesa.jpg" alt="Mesa de madeira com caneca verde número 9 e plantinha em vaso de vidro" loading="lazy" width="1000" height="700"></div></div>
+ <div class="larga" style="aspect-ratio:3/4;max-height:760px;grid-column:1/-1" data-entra="foto"><div class="pic" style="height:100%"><img src="img/salao.jpg" alt="Salão com parede terracota, parede verde e mesas de madeira" loading="lazy" width="900" height="1200"></div></div>
+</div></div></section>
+
+<section class="jardim"><div class="w"><span class="rot">o jardim</span><h2>Mesa debaixo da árvore</h2>
+ <p style="max-width:34em">No pátio, árvores grandes dão sombra, tem canteiro redondo no gramado e mesinhas espalhadas. É o canto onde a flor do prato conversa com a flor do chão.</p>
+ <div class="gj">
+  <div class="pic t" data-entra="foto"><div class="pic" style="height:100%"><img src="img/arvore.jpg" alt="Pátio com árvores e mesas ao fundo" loading="lazy" width="1200" height="857"></div></div>
+  <div class="pic"><img src="img/jardim.jpg" alt="Jardim com folhagem e canteiro redondo" loading="lazy" width="900" height="1200"></div>
+  <div class="pic"><img src="img/patio.jpg" alt="Pátio de piso de pedra com mesas e árvore" loading="lazy" width="900" height="1200"></div>
+ </div>
+</div></section>
+
+<section class="perto"><div class="w"><span class="rot" style="color:var(--terra)">de pertinho</span><h2>O que a flor faz no prato</h2>
+ <p style="max-width:34em">Zínia vermelha no sanduíche, jasmim-manga ao lado do café, florzinha amarela na tigela. Detalhes que a gente guarda na memória.</p>
+ <div class="grade">
+  <div class="pic"><img src="img/fa.jpg" alt="Sanduíche com zínia vermelha de perto" loading="lazy" width="1200" height="900"></div>
+  <div class="pic"><img src="img/fb.jpg" alt="Prato com jasmim-manga e café" loading="lazy" width="1200" height="900"></div>
+  <div class="pic"><img src="img/fc.jpg" alt="Tigela de ovos mexidos com florzinha" loading="lazy" width="900" height="1200"></div>
+  <div class="pic"><img src="img/canteiro.jpg" alt="Canteiro redondo florido no jardim" loading="lazy" width="1200" height="550"></div>
+ </div>
+</div></section>
+
+<section class="dep"><div class="w"><span class="rot" style="color:var(--terra)">quem já sentou</span><h2>O que dizem no Google</h2>
+ <div class="cards">
+  <div class="card"><div class="e">★★★★★</div><p>“É o lugar mais lindo de Prudente, aconchegante, estiloso, lindo e super confortável! A comida eu não tenho nem palavras, impecável! E o atendimento ótimo também.”</p><small>Carolina S., no Google</small></div>
+  <div class="card"><div class="e">★★★★★</div><p>“Fui almoçar e fiquei encantada com o lugar e o sabor da comida! Ambiente lindo e muito aconchegante, cardápio com muita variedade e o risoto estava muito gostoso, amei!”</p><small>Rafaele M., no Google</small></div>
+  <div class="card"><div class="e">★★★★★</div><p>“Tive uma tarde maravilhosa aqui com uma amiga! O local é super acolhedor, gostoso e o atendimento foi excelente. Saímos de lá com o coração quentinho. Super recomendo!”</p><small>Sula S., no Google</small></div>
+ </div>
+</div></section>
+
+<section class="pedido" id="pedido"><div class="w"><span class="rot">monte o pedido</span><h2>Diga o que quer, a gente responde</h2>
+ <p style="opacity:.85">Marque o que você quer e toque no botão: a mensagem já vai pronta para o WhatsApp da Floá.</p>
+ <form data-pedido="5518997035617" data-oi="Oi, Floá! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="o sanduíche" checked>Sanduíche</label>
+   <label><input type="checkbox" value="o pão tostado">Pão tostado</label>
+   <label><input type="checkbox" value="a tigela de ovos mexidos">Ovos mexidos</label>
+   <label><input type="checkbox" value="um suco de laranja">Suco de laranja</label>
+   <label><input type="checkbox" value="um café">Café</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label>
+  <input id="det" type="text" maxlength="160" placeholder="Para que horas, quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Floá! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5518997035617" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="duv"><div class="w"><span class="rot" style="color:var(--terra)">dúvidas</span><h2>Antes de vir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque os itens em “monte o pedido” e envie pelo WhatsApp. A Floá responde com o que tem no dia.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, assim você vê o que está valendo hoje.</p></details>
+ <details><summary>Que horas abre?</summary><p>De terça a sábado, das 9h30 às 18h. Segunda, das 11h às 14h. Domingo fechado.</p></details>
+ <details><summary>Onde fica?</summary><p>Rua Desbravador Ceará, 66, Bairro do Bosque, Presidente Prudente - SP.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp, a Floá responde na hora.</p></details>
+ <details><summary>Posso ficar no jardim?</summary><p>O jardim faz parte da casa. Para saber das mesas livres no dia, pergunte no WhatsApp.</p></details>
+</div></section>
+
+<section class="hor"><div class="w"><div class="g">
+ <div><span class="rot">horário</span><h2>Quando a casa abre</h2>
+  <table>
+   <tr><td>Segunda</td><td>11:00 – 14:00</td></tr>
+   <tr><td>Terça a sexta</td><td>09:30 – 18:00</td></tr>
+   <tr><td>Sábado</td><td>09:30 – 18:00</td></tr>
+   <tr><td>Domingo</td><td>Fechado</td></tr>
+  </table></div>
+ <div><span class="rot">endereço</span><h2>Vem sentar</h2>
+  <address>Rua Desbravador Ceará, 66<br>Bairro do Bosque<br>Presidente Prudente - SP, 19010-220</address>
+  <div class="acoes"><a class="btn j" data-btn href="https://wa.me/5518997035617?text=Oi%2C%20Flo%C3%A1!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  <a class="btn l" data-btn href="https://maps.google.com/?cid=12420828163210743508" target="_blank" rel="noopener">Abrir no mapa</a></div></div>
+</div></div></section>
+<footer><div class="w">Floá Café e Flor · Presidente Prudente - SP · (18) 99703-5617</div></footer>
+<div class="fixo" id="fixo"><a class="btn" data-btn href="#pedido">Monte o seu pedido</a></div>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>window.innerHeight*0.9)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
